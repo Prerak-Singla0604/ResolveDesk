@@ -9,9 +9,9 @@ spring:
     username: ${DB_USERNAME:resolvedesk}
     password: ${DB_PASSWORD:resolvedesk}
   jpa:
-    # "update" keeps the demo simple. A production app would use Flyway or Liquibase migrations.
+    # Flyway owns the schema (db/migration). Hibernate only checks that the entities match it.
     hibernate:
-      ddl-auto: update
+      ddl-auto: validate
     open-in-view: false
     properties:
       hibernate:
