@@ -125,6 +125,12 @@ mvn test
 
 ---
 
+## Database performance
+
+Flyway manages the schema. Measurements of the indexing changes are in [docs/performance.md](docs/performance.md).
+
+---
+
 ## API overview
 
 | Method | Endpoint | Who | Description |
@@ -169,7 +175,6 @@ frontend/src/
 
 ## Planned improvements
 
-- Database migrations with Flyway instead of `ddl-auto=update`
 - Email notifications when a ticket is updated
 - SLA timers (e.g. urgent tickets must get a reply within 1 hour)
 - Kubernetes manifests and deployment to a cloud provider

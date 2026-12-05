@@ -6,6 +6,10 @@ spring:
     url: jdbc:h2:mem:resolvedesk;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
     username: sa
     password:
+  # Migrations use PostgreSQL features, so H2 tests build the schema from the entities.
+  # CI runs the real migrations against PostgreSQL.
+  flyway:
+    enabled: false
   jpa:
     hibernate:
       ddl-auto: create-drop
